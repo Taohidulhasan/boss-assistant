@@ -1,5 +1,5 @@
 // Sage connection through the office sales dashboard ("BD Sea Food Sales Intelligence",
-// http://192.168.1.12:8000), which already reads Sage 50 through its bridge and makes
+// http://192.168.1.50:8000), which already reads Sage 50 through its bridge and makes
 // invoice and statement PDFs. The assistant logs in to it like a person would (a
 // dedicated user), or uses an X-API-Key. URLs are editable in Settings > Sage.
 //

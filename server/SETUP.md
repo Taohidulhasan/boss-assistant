@@ -4,7 +4,7 @@ Do these once. Each step can be done on a different day. The app works with what
 
 ## 1. Put the assistant on an office PC
 
-The assistant must run inside the office network so it can read the sales dashboard (`192.168.1.12:8000`). The best place is the **dashboard PC (.12) itself**, or any PC that stays switched on.
+The assistant must run inside the office network so it can read the sales dashboard (`192.168.1.50:8000`). The best place is the **dashboard PC itself**, or any PC that stays switched on.
 
 1. Copy the `boss-assistant` folder to that PC, e.g. `C:\BossAssistant`.
 2. Open PowerShell **as Administrator** in that folder and run:
@@ -23,7 +23,7 @@ Your phone, WhatsApp and Google/Microsoft sign-in need an `https://` address. Th
 ## 3. Connect Sage (sales dashboard)
 
 1. In the sales dashboard, create a user just for the assistant (e.g. `assistant`), with permission to view customers, invoices and statements.
-2. In Boss Assistant › Settings › Sage, enter `http://192.168.1.12:8000`, that username and password, then tap **Test**.
+2. In Boss Assistant › Settings › Sage, enter `http://192.168.1.50:8000`, that username and password, then tap **Test**.
 
 ## 4. Connect the AI
 

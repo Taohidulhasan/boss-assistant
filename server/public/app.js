@@ -347,11 +347,11 @@ async function viewSettings() {
   <div class="card"><h3>📧 Email</h3>
     ${acc.filter((a) => a.type !== "whatsapp").map(accRow).join("") || `<p class="muted">No email connected yet.</p>`}
     <div class="row"><a class="btn primary" href="/oauth/gmail/start" ${s.google.clientId ? "" : "aria-disabled=true"}>+ Connect Gmail</a><a class="btn primary" href="/oauth/outlook/start">+ Connect Outlook</a><button class="btn" data-test="email">Check now</button></div>
-    <details style="margin-top:10px" ${acc.length ? "" : "open"}><summary>+ Add other mailbox (e.g. @bdtrading.ie)</summary>
+    <details style="margin-top:10px" ${acc.length ? "" : "open"}><summary>+ Add other mailbox (e.g. @yourcompany.ie)</summary>
       <p class="muted small">For mailboxes on your web host's mail server. Your host's help pages list the "IMAP" and "SMTP" settings.</p>
       <label>Email address</label><input id="im_user" placeholder="name@yourcompany.ie" autocomplete="off">
       <label>Password</label><input id="im_pass" type="password" autocomplete="new-password">
-      <label>Name shown to customers</label><input id="im_name" placeholder="Syed – BD Trading">
+      <label>Name shown to customers</label><input id="im_name" placeholder="Name – Your Company">
       <label>Incoming (IMAP) server</label><input id="im_host" placeholder="mail.yourcompany.ie">
       <label>IMAP port</label><input id="im_port" value="993" inputmode="numeric">
       <label>Outgoing (SMTP) server</label><input id="im_shost" placeholder="mail.yourcompany.ie">
@@ -391,7 +391,7 @@ async function viewSettings() {
 
   <div class="card"><h3>📒 Sage <span class="chip ${o.connections.sage ? "ok" : ""}">${o.connections.sage ? "set" : "not set"}</span></h3>
     <p class="muted small">Invoices and statements come from your sales dashboard, which reads Sage 50. Give the assistant its own login on that dashboard.</p>
-    <label>Sales dashboard address</label><input data-k="sage.url" value="${esc(s.sage.url)}" placeholder="http://192.168.1.12:8000">
+    <label>Sales dashboard address</label><input data-k="sage.url" value="${esc(s.sage.url)}" placeholder="http://192.168.1.50:8000">
     <label>Assistant's username on the dashboard</label><input data-k="sage.username" value="${esc(s.sage.username)}" autocomplete="off">
     <label>Assistant's password on the dashboard</label><input data-k="sage.password" type="password" value="${esc(s.sage.password)}" autocomplete="new-password">
     <label>X-API-Key (optional)</label><input data-k="sage.apiKey" value="${esc(s.sage.apiKey)}">

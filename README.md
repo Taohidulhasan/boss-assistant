@@ -1,8 +1,21 @@
-# Boss Assistant (BD Trading)
+# Boss Assistant: email, WhatsApp and voice assistant for a business owner
 
-Personal assistant for the boss: email and WhatsApp requests, Sage 50 invoices and statements
-(read through the sales dashboard), reminders with phone alarms, to-dos, route-wise customer calls,
-payment chasing, and a hold-to-talk voice assistant. Nothing is ever sent to a customer without the boss tapping Send.
+A personal assistant for the owner of a small business, with a server, a PC web dashboard and a native Android app.
+It reads incoming email and WhatsApp messages, finds the invoice or statement a customer is asking for, and prepares
+the reply. **Nothing is sent to a customer until the owner taps Send.**
+
+## What it does
+
+- **Customer requests:** spots a request for an invoice or statement, fetches the PDF from Sage 50 through the
+  office sales dashboard, and drafts a reply with it attached.
+- **Email replies:** suggests a reply to each new message, which the owner can send, save as a draft, rewrite or dismiss.
+- **Voice commands:** hold to talk, for example "remind me to pay VAT on the 20th at 10".
+- **Reminders and to-dos**, with phone alarms, plus a morning summary.
+- **Customer calls and payment chasing**, organised by delivery route.
+
+The message analysis and voice commands use the Claude API, with a simpler keyword fallback when no API key is set.
+
+## What's in this repo
 
 | Folder | What it is |
 |---|---|

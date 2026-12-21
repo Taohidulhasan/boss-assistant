@@ -1,10 +1,10 @@
-# Boss Assistant (BD Trading)
+# Boss Assistant server
 
 A personal assistant for the boss. It reads Gmail, Outlook and WhatsApp, gets invoices and statements from Sage (through the office sales dashboard), drafts replies, takes voice commands and sends reminders. **Nothing is ever sent until the boss taps Send.**
 
 - **Dashboard**: works in any browser on a PC.
 - **Android app**: the same dashboard, installed from Chrome ("Install app"). It has its own icon, works full screen and shows notifications.
-- **Server**: one small Node.js program. It runs on an office PC so it can reach the sales dashboard at `192.168.1.12:8000`.
+- **Server**: one small Node.js program. It runs on an office PC so it can reach the sales dashboard at `192.168.1.50:8000`.
 
 ## What it does
 

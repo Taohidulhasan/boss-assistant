@@ -1,0 +1,14 @@
+# secrets and data — never commit
+.env
+*.jks
+*.keystore
+keystore-password.txt
+server/data/
+*.db
+# build output
+node_modules/
+android/build/
+android/app/build/
+android/.gradle/
+android/.kotlin/
+android/local.properties
