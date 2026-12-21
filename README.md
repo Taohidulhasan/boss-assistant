@@ -4,6 +4,16 @@ A personal assistant for the owner of a small business, with a server, a PC web 
 It reads incoming email and WhatsApp messages, finds the invoice or statement a customer is asking for, and prepares
 the reply. **Nothing is sent to a customer until the owner taps Send.**
 
+## Screenshots
+
+| Waiting for approval | Inbox, summarised | Voice command | Reminders |
+|---|---|---|---|
+| ![Approval queue on a phone](docs/screenshots/phone-approvals.png) | ![Inbox on a phone](docs/screenshots/phone-inbox.png) | ![Voice command result](docs/screenshots/phone-voice.png) | ![Reminders](docs/screenshots/phone-reminders.png) |
+
+![Approval queue on a PC](docs/screenshots/desktop-approvals.png)
+
+These show the web dashboard at phone and PC size. All customers and messages are invented demo data.
+
 ## What it does
 
 - **Customer requests:** spots a request for an invoice or statement, fetches the PDF from Sage 50 through the
